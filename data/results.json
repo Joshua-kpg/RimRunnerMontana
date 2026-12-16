@@ -2341,6 +2341,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "d1e65a48-fb1b-4ab2-9681-1896bec87008": {
+   "awayMp": "f124dc64-e58f-48ff-a6af-dd87d7846aef",
+   "awayScore": 44,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "mt26-0158",
+   "homeMp": "317db2fa-0ade-454c-8236-a7623ac96ccf",
+   "homeScore": 41,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "d3dd2036-5c47-4f4b-9b2e-2af5abdf5bca": {
    "awayMp": "dc8003c5-aa7c-4765-82c1-9e5df89dad87",
    "awayScore": 58,
